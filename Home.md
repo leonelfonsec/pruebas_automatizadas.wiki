@@ -1,33 +1,15 @@
 # Pruebas automatizadas de software
 ## Entrega Semana 5
-### Integrantes del equipo:
-* Andrea Villamizar - af.villamizarr1@uniandes.edu.co
-* Angello Villegas - a.villegasc2@uniandes.edu.co
+### Integrante del equipo:
 * Nelson Leonel Fonseca - n.fonsecao@uniandes.edu.co
-* Zamir Narro - j.narro@uniandes.edu.co
 
 ### Funcionalidades y escenarios seleccionados
 
 | ID| Nombre Escenario |Funcionalidad | Responsable |
 | --- | --- | --- | --- |
-|EP01|Crear un borrador y publicar un post| Administración de post| Zamir Narro |
-|EP02|Crear un tag, asignarlo a un post y ver en sitio| Administración de post| Zamir Narro |
-|EP03|Crear 2 post con mismo titulo y verificar que URL sean distintas| Administración de post| Zamir Narro | 
-|EP04|Crear post, verificar, eliminar post y verificar que no exista| Administración de post| Zamir Narro |
-|EP05|Crear post, verificar, actualizar y verificar actualización| Administración de post| Zamir Narro |
-|EP06|Creación de suscriptores desde el portal administrativo| Administración de suscriptores desde el portal administrativo | Andrea Villamizar|
-|EP07|Eliminar suscriptor desde el portal administrativo | Administración de suscriptores desde el portal administrativo |Andrea Villamizar|
-|EP08|Filtrar suscriptores| Administración de suscriptores desde el portal administrativo |Andrea Villamizar|
-|EP09|Edición de suscriptores| Administración de suscriptores desde el portal administrativo |Andrea Villamizar|
-|EP010|Editar descripción de portal principal| Gestión de información de portal principal |Andrea Villamizar|
-|EP011|Creación de nueva página| Administración de páginas |Angello Villegas|
-|EP012|Guardar Draft| Administración de páginas |Angello Villegas|
-|EP013|Eliminación de nueva página| Administración de páginas |Angello Villegas|
-|EP014|Editar página| Administración de páginas |Angello Villegas|
-|EP015|Publicar page| Administración de páginas |Angello Villegas|
-|EP016|Verificar que la creación de tags sea exitosa| Administración de tags|Nelson Leonel Fonseca|
-|EP017|Verificar que la edición de tags sea exitosa| Administración de tags |Nelson Leonel Fonseca|
-|EP018|Verificar que la eliminación de tags sea exitosa| Administración de tags |Nelson Leonel Fonseca|
+|EP001|Verificar que la creación de tags sea exitosa| Administración de tags|Nelson Leonel Fonseca|
+|EP002|Verificar que la edición de tags sea exitosa| Administración de tags |Nelson Leonel Fonseca|
+|EP003|Verificar que la eliminación de tags sea exitosa| Administración de tags |Nelson Leonel Fonseca|
 
 ### Resumen PRO y CONTRAS de Kraken y Cypress
 
@@ -35,14 +17,14 @@
 - Permite manejo de multiples usuarios
 - Product owners, business analysts y stakeholders pueden escribir los casos de prueba
 - Diseñado para el uso del formato Gherkin
-#### Cons
+#### Contras kraken
 - Baja compatibilidad con arquitecturas ARM
 - La rehusaiblidad de los escenarios es menor en comparación con Cypress
 
 #### Pros Cypress
 - Framework bastante robusto, requiere poca configuración
 - Permite el uso de patrón Page Object Model lo cual facilita el entendimiento de los test cases y la reusabilidad
-#### Desventajas
+#### Contras Cypress
 - No es posible simular multiples usuarios
 - Requiere conocimiento técnico para escribir y entender los casos de prueba
 
