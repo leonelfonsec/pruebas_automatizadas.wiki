@@ -82,7 +82,7 @@ https://github.com/jnarro-miso/ghost-issue-tracker/issues
 5. [[BUG] Defecto visual: en la vista de páginas el filtro de tipo de acceso fue removido](https://github.com/jnarro-miso/ghost-issue-tracker/issues/25)
 
 ## Semana 7
-Separacion de equipo 8 - 30 escenarios y 3 issues
+Separacion de equipo 8, se hicieron 30 escenarios y 3 issues
 ###  Descripción de los 30 escenarios generados:
 |ITEM|  Escenario | Descripcion|
 | ---| --- | --- | 
