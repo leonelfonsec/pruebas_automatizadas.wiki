@@ -100,11 +100,15 @@ https://github.com/jnarro-miso/ghost-issue-tracker/issues
 |9| E19Apriorikraken     |  verificar que el enlace entre tags y post sea exitosa con datos apriori de mockaru    |  
 |10| E20Apriorikraken    |  verificar que el enlace entre tags y post sea exitosa con datos apriori de mockaru y dejando campos vacios     |  
 |11| E16AleatorioCypress    | verificar que la creacion de tags sea exitosa con datos aleatroios de facker     |    
-|12| E17AleatorioCypress    |      | 
-|13| E18AleatorioCypress    |      | 
-|14| E19AleatorioCypress    |      | 
-|15| E20AleatorioCypress    |      |  
-
+|12| E17AleatorioCypress    | verificar que la edicion de tags sea exitosa con datos aleatroios de facker      | 
+|13| E18AleatorioCypress    | verificar que la creacion de tags sea exitosa con datos aleatorios de faker pero dejamos campos vacios y verificamos advertencia de obligatoriedad del campo      | 
+|14| E19AleatorioCypress    | verificar que el enlace entre tags y post sea exitosa con datos aleatroios de facker     | 
+|15| E20AleatorioCypress    | verificar que el enlace entre tags y post sea exitosa con datos aleatorios de faker y dejando campos vacios      |  
+|16| E16Aleatoriokraken   | verificar que la creacion de tags sea exitosa con datos aleatroios de facker     |    
+|17| E17Aleatoriokraken     | verificar que la edicion de tags sea exitosa con datos aleatroios de facker      | 
+|18| E18Aleatoriokraken     | verificar que la creacion de tags sea exitosa con datos aleatorios de faker pero dejamos campos vacios y verificamos advertencia de obligatoriedad del campo      | 
+|19| E19Aleatoriokraken     | verificar que el enlace entre tags y post sea exitosa con datos aleatroios de facker     | 
+|20| E20Aleatoriokraken     | verificar que el enlace entre tags y post sea exitosa con datos aleatorios de faker y dejando campos vacios      |  
 
 ### Reporte de Incidencias:
 https://github.com/
