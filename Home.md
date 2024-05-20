@@ -107,5 +107,5 @@ https://github.com/jnarro-miso/ghost-issue-tracker/issues
 |20| E20Aleatoriokraken     | verificar que el enlace entre tags y post sea exitosa con datos aleatorios de faker y dejando campos vacios      |  
 
 ### Reporte de Incidencias:
-https://github.com/
+https://github.com/leonelfonsec/pruebas_automatizadas/issues
 
