@@ -87,9 +87,23 @@ https://github.com/jnarro-miso/ghost-issue-tracker/issues
 
 ### Funcionalidades y escenarios seleccionados
 
-|  Escenario | Nombre Escenario |A-priori|
-| --- | --- | --- | 
-|     |      |    |
+||  Escenario | Descripcion|
+|| --- | --- | 
+|1| E16AprioriCypress    |  verificar que la creacion de tags sea exitosa con datos apriori de mockaru    |
+|2| E17AprioriCypress    |  verificar que la edicion de tags sea exitosa con datos apriori de mockaru     |    
+|3| E18AprioriCypress    |  verificar que la creacion de tags sea exitosa con datos apriori de mockaru pero dejamos campos vacios y verificamos advertencia de obligatoriedad del campo   |    
+|4| E19AprioriCypress    |  verificar que el enlace entre tags y post sea exitosa con datos apriori de mockaru      |    
+|5| E20AprioriCypress    |  verificar que el enlace entre tags y post sea exitosa con datos apriori de mockaru y dejando campos vacios    | 
+|6| E16Apriorikraken     |  verificar que la creacion de tags sea exitosa con datos apriori de mockaru      |  
+|7| E17Apriorikraken     |  verificar que la creacion de tags sea exitosa con datos apriori de mockaru     |  
+|8| E18Apriorikraken     |  verificar que la creacion de tags sea exitosa con datos apriori de mockaru pero dejamos campos vacios y verificamos advertencia de obligatoriedad del campo    |  
+|9| E19Apriorikraken     |  verificar que el enlace entre tags y post sea exitosa con datos apriori de mockaru    |  
+|10| E20Apriorikraken    |  verificar que el enlace entre tags y post sea exitosa con datos apriori de mockaru y dejando campos vacios     |  
+|11| E16AleatorioCypress    | verificar que la creacion de tags sea exitosa con datos aleatroios de facker     |    
+|12| E17AleatorioCypress    |      | 
+|13| E18AleatorioCypress    |      | 
+|14| E19AleatorioCypress    |      | 
+|15| E20AleatorioCypress    |      |  
 
 
 ### Reporte de Incidencias:
