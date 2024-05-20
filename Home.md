@@ -31,7 +31,7 @@
 
 ## Entrega Semana 6
 
-### Funcionalidades y escenarios seleccionados
+### Escenarios seleccionados
 
 | ID| Nombre Escenario |Funcionalidad | Responsable |Herramienta VRT
 | --- | --- | --- | --- | --- |
@@ -88,7 +88,7 @@ https://github.com/jnarro-miso/ghost-issue-tracker/issues
 ### Funcionalidades y escenarios seleccionados
 
 ||  Escenario | Descripcion|
-|| --- | --- | 
+| --- | --- | 
 |1| E16AprioriCypress    |  verificar que la creacion de tags sea exitosa con datos apriori de mockaru    |
 |2| E17AprioriCypress    |  verificar que la edicion de tags sea exitosa con datos apriori de mockaru     |    
 |3| E18AprioriCypress    |  verificar que la creacion de tags sea exitosa con datos apriori de mockaru pero dejamos campos vacios y verificamos advertencia de obligatoriedad del campo   |    
