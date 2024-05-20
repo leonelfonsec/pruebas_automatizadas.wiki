@@ -83,10 +83,6 @@ https://github.com/jnarro-miso/ghost-issue-tracker/issues
 
 ## Semana 7
 ###  Descripción de los 30 escenarios generados:
-
-
-### Funcionalidades y escenarios seleccionados
-
 |ITEM|  Escenario | Descripcion|
 | ---| --- | --- | 
 |1| E16AprioriCypress    |  verificar que la creacion de tags sea exitosa con datos apriori de mockaru    |
