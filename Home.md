@@ -111,7 +111,7 @@ https://github.com/leonelfonsec/pruebas_automatizadas/issues
 
 
 https://github.com/leonelfonsec/pruebas_automatizadas/issues/3
-#3 opened 1 hour ago by [leonelfonsec](https://github.com/leonelfonsec/pruebas_automatizadas/issues?q=is%3Aissue+is%3Aopen+author%3Aleonelfonsec)
+[leonelfonsec](https://github.com/leonelfonsec/pruebas_automatizadas/issues?q=is%3Aissue+is%3Aopen+author%3Aleonelfonsec)
 https://github.com/leonelfonsec/pruebas_automatizadas/issues/2
-#2 opened 1 hour ago by [leonelfonsec](https://github.com/leonelfonsec/pruebas_automatizadas/issues?q=is%3Aissue+is%3Aopen+author%3Aleonelfonsec)
+[leonelfonsec](https://github.com/leonelfonsec/pruebas_automatizadas/issues?q=is%3Aissue+is%3Aopen+author%3Aleonelfonsec)
 https://github.com/leonelfonsec/pruebas_automatizadas/issues/1
