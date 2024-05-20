@@ -80,3 +80,18 @@ https://github.com/jnarro-miso/ghost-issue-tracker/issues
 3. [[BUG] Defecto visual: lista de páginas no tiene botón de edición](https://github.com/jnarro-miso/ghost-issue-tracker/issues/23)
 4. [[BUG] Defecto visual: No se confirma la eliminación de un usuario. ](https://github.com/jnarro-miso/ghost-issue-tracker/issues/24)
 5. [[BUG] Defecto visual: en la vista de páginas el filtro de tipo de acceso fue removido](https://github.com/jnarro-miso/ghost-issue-tracker/issues/25)
+
+## Semana 7
+###  Descripción de cómo los 30 escenarios fueron generados:
+
+
+### Funcionalidades y escenarios seleccionados
+
+|  Escenario | Nombre Escenario |A-priori|
+| --- | --- | --- | 
+|     |      |    |
+
+
+### Reporte de Incidencias:
+https://github.com/
+
