@@ -82,7 +82,7 @@ https://github.com/jnarro-miso/ghost-issue-tracker/issues
 5. [[BUG] Defecto visual: en la vista de páginas el filtro de tipo de acceso fue removido](https://github.com/jnarro-miso/ghost-issue-tracker/issues/25)
 
 ## Semana 7
-###  Descripción de cómo los 30 escenarios fueron generados:
+###  Descripción de los 30 escenarios generados:
 
 
 ### Funcionalidades y escenarios seleccionados
