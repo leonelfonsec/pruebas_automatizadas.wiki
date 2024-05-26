@@ -123,7 +123,7 @@ https://github.com/leonelfonsec/pruebas_automatizadas/issues/1
 --
 [Issues](https://github.com/leonelfonsec/pruebas_automatizadas/issues)
 --
-##PRUEBAS
+PRUEBAS
 Identificador | Prueba | Navegador | Dispositivo | Objetivo de la   prueba
 -- | -- | -- | -- | --
 E01 | Crear Tag | Chrome | PC | Pobar ghost en   diferentes navegadores para PC
