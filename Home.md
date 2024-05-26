@@ -116,10 +116,10 @@ https://github.com/leonelfonsec/pruebas_automatizadas/issues/2
 https://github.com/leonelfonsec/pruebas_automatizadas/issues/1
 
 ## Entrega Semana 8
-
-Estrategia de pruebas
-[estrategia-pruebas.docx](https://github.com/leonelfonsec/pruebas_automatizadas/files/15445711/estrategia-pruebas.docx)
-Video de estrategia
-[Video](https://drive.google.com/file/d/1OirXF0KxFttUJK0JsTyBTRLmezXVFJPx/view?usp=drive_link)
-Issues
-[Issues](https://github.com/leonelfonsec/pruebas_automatizadas/issues)
+--
+-[Estrategia de pruebas](https://github.com/leonelfonsec/pruebas_automatizadas/files/15445711/estrategia-pruebas.docx)
+--
+-[Video de la estrategia](https://drive.google.com/file/d/1OirXF0KxFttUJK0JsTyBTRLmezXVFJPx/view?usp=drive_link)
+--
+-[Issues](https://github.com/leonelfonsec/pruebas_automatizadas/issues)
+--
