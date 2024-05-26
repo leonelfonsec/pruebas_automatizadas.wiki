@@ -123,3 +123,40 @@ https://github.com/leonelfonsec/pruebas_automatizadas/issues/1
 --
 [Issues](https://github.com/leonelfonsec/pruebas_automatizadas/issues)
 --
+##PRUEBAS
+Identificador | Prueba | Navegador | Dispositivo | Objetivo de la   prueba
+-- | -- | -- | -- | --
+E01 | Crear Tag | Chrome | PC | Pobar ghost en   diferentes navegadores para PC
+E02 | Editar Tag | Chrome | PC | Pobar ghost en   diferentes navegadores para PC
+E03 | Eliminar Tag | Chrome | PC | Pobar ghost en   diferentes navegadores para PC
+E04 | Verificar que el   enlace entre un tag y un post | Chrome | PC | Pobar ghost en   diferentes navegadores para PC
+E05 | Verificacion que el   post en el site si tenga el tag | Chrome | PC | Pobar ghost en   diferentes navegadores para PC
+E06 | Crear Tag | Electron | PC | Pobar ghost en   diferentes navegadores para PC
+E07 | Editar Tag | Electron | PC | Pobar ghost en   diferentes navegadores para PC
+E08 | Eliminar Tag | Electron | PC | Pobar ghost en   diferentes navegadores para PC
+E09 | Verificar que el   enlace entre un tag y un post | Electron | PC | Pobar ghost en   diferentes navegadores para PC
+E10 | Verificacion que el   post en el site si tenga el tag | Electron | PC | Pobar ghost en   diferentes navegadores para PC
+E11 | Crear Tag | Edge | PC | Pobar ghost en   diferentes navegadores para PC
+E12 | Editar Tag | Edge | PC | Pobar ghost en   diferentes navegadores para PC
+E13 | Eliminar Tag | Edge | PC | Pobar ghost en   diferentes navegadores para PC
+E14 | Verificar que el   enlace entre un tag y un post | Edge | PC | Pobar ghost en   diferentes navegadores para PC
+E15 | Verificacion que el   post en el site si tenga el tag | Edge | PC | Pobar ghost en   diferentes navegadores para PC
+E16 | Crear Tag | Chrome | Smarthphone | Pobar ghost en   diferentes navegadores para smartphone
+E17 | Editar Tag | Chrome | Smarthphone | Pobar ghost en   diferentes navegadores para smartphone
+E18 | Eliminar Tag | Chrome | Smarthphone | Pobar ghost en   diferentes navegadores para smartphone
+E19 | Verificar que el   enlace entre un tag y un post | Chrome | Smarthphone | Pobar ghost en   diferentes navegadores para smartphone
+E20 | Verificacion que el   post en el site si tenga el tag | Chrome | Smarthphone | Pobar ghost en   diferentes navegadores para smartphone
+E21 | Crear Tag | Electron | Smarthphone | Pobar ghost en   diferentes navegadores para smartphone
+E22 | Editar Tag | Electron | Smarthphone | Pobar ghost en   diferentes navegadores para smartphone
+E23 | Eliminar Tag | Electron | Smarthphone | Pobar ghost en   diferentes navegadores para smartphone
+E24 | Verificar que el   enlace entre un tag y un post | Electron | Smarthphone | Pobar ghost en   diferentes navegadores para smartphone
+E25 | Verificacion que el   post en el site si tenga el tag | Electron | Smarthphone | Pobar ghost en   diferentes navegadores para smartphone
+E26 | Crear Tag | Edge | Smarthphone | Pobar ghost en   diferentes navegadores para smartphone
+E27 | Editar Tag | Edge | Smarthphone | Pobar ghost en   diferentes navegadores para smartphone
+E28 | Eliminar Tag | Edge | Smarthphone | Pobar ghost en   diferentes navegadores para smartphone
+E29 | Verificar que el   enlace entre un tag y un post | Edge | Smarthphone | Pobar ghost en   diferentes navegadores para smartphone
+E30 | Verificacion que el   post en el site si tenga el tag | Edge | Smarthphone | Pobar ghost en   diferentes navegadores para smartphone
+E31 | Probar accesibilidad   en el dashboard | Chrome | PC | Probar la   accesibilidad para las paginas principales
+E32 | Probar accesibilidad   en los posts | Chrome | PC | Probar la   accesibilidad para las paginas principales
+E33 | Probar accesibilidad   en las pages | Chrome | PC | Probar la   accesibilidad para las paginas principales
+E34 | Probar accesibilidad   en los tags | Chrome | PC | Probar la   accesibilidad para las paginas principales
