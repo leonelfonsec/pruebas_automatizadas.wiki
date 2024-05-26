@@ -160,3 +160,5 @@ E31 | Probar accesibilidad   en el dashboard | Chrome | PC | Probar la   accesib
 E32 | Probar accesibilidad   en los posts | Chrome | PC | Probar la   accesibilidad para las paginas principales
 E33 | Probar accesibilidad   en las pages | Chrome | PC | Probar la   accesibilidad para las paginas principales
 E34 | Probar accesibilidad   en los tags | Chrome | PC | Probar la   accesibilidad para las paginas principales
+
+lOS RESULTADOS DE LAS PRUEBAS ESTAN DENTRO DE LA CARPETA EVIDENCIAS
