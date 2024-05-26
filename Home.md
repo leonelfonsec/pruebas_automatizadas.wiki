@@ -161,4 +161,4 @@ E32 | Probar accesibilidad   en los posts | Chrome | PC | Probar la   accesibili
 E33 | Probar accesibilidad   en las pages | Chrome | PC | Probar la   accesibilidad para las paginas principales
 E34 | Probar accesibilidad   en los tags | Chrome | PC | Probar la   accesibilidad para las paginas principales
 
-lOS RESULTADOS DE LAS PRUEBAS ESTAN DENTRO DE LA CARPETA EVIDENCIAS
+LOS RESULTADOS DE LAS PRUEBAS ESTAN DENTRO DE LA CARPETA EVIDENCIAS DEL REPOSITORIO
